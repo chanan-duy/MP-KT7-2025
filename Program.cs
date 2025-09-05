@@ -39,9 +39,26 @@ public static class MainLogic
         PrettyPrintList(someObjectsConverted);
     }
 
+    private static void AnimalLogic(IEnumerable<Animal> animals, Action<Animal> callback)
+    {
+        foreach (var animal in animals)
+        {
+            callback(animal);
+        }
+    }
+
+    private static void RunAnimalsLogic()
+    {
+        Animal[] animals = [new Dog("d1"), new Dog("d2"), new Cat("c1")];
+
+        AnimalLogic(animals, animal => animal.SayHello());
+    }
+
     public static void RunLogic()
     {
         RunConverterLogic();
+        Console.Write(Environment.NewLine);
+        RunAnimalsLogic();
         Console.Write(Environment.NewLine);
     }
 }
