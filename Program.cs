@@ -54,12 +54,21 @@ public static class MainLogic
         AnimalLogic(animals, animal => animal.SayHello());
     }
 
+    private static void RunCalculatorLogic()
+    {
+        Console.WriteLine(Calculator.Calc(2, 12, Calculator.Add));
+        Console.WriteLine(Calculator.Calc(2, 12, Calculator.Subtract));
+        Console.WriteLine(Calculator.Calc(2, 12, Calculator.Multiply));
+        Console.WriteLine(Calculator.Calc(2, 0, Calculator.Divide));
+    }
+
     public static void RunLogic()
     {
         RunConverterLogic();
         Console.Write(Environment.NewLine);
         RunAnimalsLogic();
         Console.Write(Environment.NewLine);
+        RunCalculatorLogic();
     }
 }
 
