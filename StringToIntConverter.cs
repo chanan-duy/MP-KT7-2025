@@ -4,6 +4,6 @@ public class StringToIntConverter : IConverter<string, int>
 {
     public int Convert(string value)
     {
-        throw new NotImplementedException();
+        return int.Parse(value);
     }
 }

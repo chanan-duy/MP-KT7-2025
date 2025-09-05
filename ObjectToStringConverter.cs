@@ -4,6 +4,6 @@ public class ObjectToStringConverter : IConverter<object, string>
 {
     public string Convert(object value)
     {
-        throw new NotImplementedException();
+        return value.ToString() ?? "null";
     }
 }
